@@ -1,0 +1,302 @@
+/* ============================================================ */
+/* UNIFIED STYLES - Merged from style.css and styles.css */
+/* ============================================================ */
+
+/* ---- GLOBAL BACKGROUND: ALL WHITE ---- */
+html, body, .stApp {
+    background-color: #ffffff !important;
+}
+
+.main .block-container,
+section.main,
+.stApp {
+    background: #ffffff !important;
+}
+
+/* Override Streamlit default max-width so content can be wide */
+.main .block-container {
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+/* Predefined page margins – rectangle format (same on all sides) */
+section.main {
+    padding: 2rem 3rem !important;
+    box-sizing: border-box !important;
+}
+
+section.main > div {
+    padding-top: 0;
+    max-width: 100%;
+    box-sizing: border-box !important;
+}
+
+/* Hide Streamlit branding */
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
+
+/* ============================================================ */
+/* LANDING PAGE STYLES (Home Page) */
+/* ============================================================ */
+
+/* Landing only: full viewport height + vertical centering (card centered in page) */
+.block-container:has(.landing-card) {
+    min-height: 100vh !important;
+    padding: 2rem 3rem !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+    max-width: 100%;
+    box-sizing: border-box !important;
+}
+
+/* Landing only: inner wrapper takes full height and centers card vertically */
+.block-container:has(.landing-card) > div {
+    width: 100% !important;
+    min-height: 100% !important;
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+}
+
+.center-wrapper {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    box-sizing: border-box !important;
+}
+
+/* Landing content – wide rectangle (use most of page width) */
+.landing-card {
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 2.5rem 3rem 2rem !important;
+    width: 90% !important;
+    max-width: 1400px !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+}
+
+/* Title – centered, consistent margin */
+.landing-card .title {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 1.5rem 0;
+    line-height: 1.1;
+    text-align: center;
+    letter-spacing: -0.02em;
+}
+
+/* Description – flat/wide, centered */
+.landing-card .desc {
+    font-size: 1.25rem;
+    color: #1a1a1a;
+    line-height: 1.6;
+    margin: 0 auto 0rem;
+    max-width: 100%;
+    width: 100%;
+    text-align: center;
+}
+
+/* Begin button (link fallback): solid yellow, rounded rectangle */
+.landing-card .begin-btn {
+    display: inline-block;
+    background: #ffc107 !important;
+    color: #1a1a1a !important;
+    font-size: 1.25rem !important;
+    font-weight: 700 !important;
+    padding: 0.75rem 2.5rem !important;
+    border-radius: 12px !important;
+    border: none !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+    transition: 0.2s !important;
+    text-decoration: none !important;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.landing-card .begin-btn:hover {
+    background: #ffca28 !important;
+    color: #1a1a1a !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Begin button – only on landing: compact width, centered (column contains .landing-card) */
+[data-testid="column"]:has(.landing-card) .stButton {
+    width: fit-content !important;
+    margin: 0 auto 0 auto !important;
+    display: flex !important;
+    justify-content: center !important;
+}
+
+[data-testid="column"]:has(.landing-card) .stButton > button {
+    width: auto !important;
+    min-width: auto !important;
+    background: #ffc107 !important;
+    color: #1a1a1a !important;
+    font-size: 1.125rem !important;
+    font-weight: 700 !important;
+    padding: 0.625rem 2rem !important;
+    border-radius: 12px !important;
+    border: none !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+[data-testid="column"]:has(.landing-card) .stButton > button:hover {
+    background: #ffca28 !important;
+    color: #1a1a1a !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Footer – centered, consistent spacing */
+.landing-card .footer {
+    margin-top: 2.5rem;
+    font-size: 0.9375rem;
+    color: #666666;
+    text-align: center;
+}
+
+/* Horizontal block containing landing: use full width */
+div[data-testid="stHorizontalBlock"]:has([data-testid="column"]:has(.landing-card)) {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 1 1 100% !important;
+}
+
+/* Landing column: force full width (override Streamlit’s 280px default) */
+[data-testid="column"]:has(.landing-card) {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 1 1 100% !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+[data-testid="column"]:has(.landing-card) > div {
+    width: 100% !important;
+    max-width: 1400px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+}
+
+/* ============================================================ */
+/* CHOOSE TOOL PAGE STYLES (Tool Selection Page) */
+/* ============================================================ */
+
+/* Choose Tool / other pages – same predefined margins */
+.block-container {
+    font-size: 18px;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto;
+    padding: 2rem 3rem !important;
+    background: #ffffff !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    text-align: center;
+}
+
+/* Page title (e.g. Choose Tool) – centered, consistent */
+h1, h2 {
+    text-align: center !important;
+    color: #1a1a1a !important;
+    font-weight: 700 !important;
+    font-size: 2rem !important;
+    margin: 0 auto 2rem !important;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    font-family: sans-serif;
+}
+
+/* Button row – equal height, centered */
+.stButton {
+    width: 100% !important;
+    min-height: 80px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Pill/capsule buttons: yellow–gold–orange gradient, very rounded, subtle shadow */
+.stButton > button {
+    width: 100% !important;
+    min-width: 140px;
+    height: 56px !important;
+    box-sizing: border-box !important;
+    background: linear-gradient(90deg, #ffd54f 0%, #ffb74d 50%, #ff8f00 100%) !important;
+    color: #1a1a1a !important;
+    font-weight: 600 !important;
+    font-size: 1.1rem !important;
+    font-family: sans-serif !important;
+    border: none !important;
+    border-radius: 9999px !important;
+    margin: 0 auto !important;
+    padding: 0.75rem 1.5rem !important;
+    box-shadow: 0 4px 16px rgba(255, 140, 0, 0.25), 0 2px 6px rgba(0, 0, 0, 0.06) !important;
+    transition: transform 0.2s, box-shadow 0.2s !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 24px rgba(255, 140, 0, 0.35), 0 2px 10px rgba(0, 0, 0, 0.08) !important;
+    background: linear-gradient(90deg, #ffe082 0%, #ffcc80 50%, #ffa726 100%) !important;
+    color: #1a1a1a !important;
+}
+
+/* Tool grid: equal columns, centered */
+div[data-testid="stHorizontalBlock"] {
+    display: flex !important;
+    width: 100% !important;
+    justify-content: center !important;
+}
+
+div[data-testid="stHorizontalBlock"] > div {
+    flex: 1 1 0 !important;
+    width: 0 !important;
+    min-width: 0 !important;
+    max-width: 280px !important;
+}
+
+/* Columns: center button content (don’t stretch on landing) */
+div[data-testid="column"]:not(:has(.landing-card)) {
+    padding: 0.75rem !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+div[data-testid="column"]:not(:has(.landing-card)) > div {
+    width: 100% !important;
+    min-height: 72px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
